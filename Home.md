@@ -1,5 +1,5 @@
 # Endangered Species Project
-## Client Staging Area- Web210 Summer '16
+## Client Staging Area | Web210 Summer '16
 
 #### Client
 
@@ -8,7 +8,7 @@
 **Organization:** Endangered Species Project  
 **Website:** www.espseattle.org
 
-#### Web Team
+#### Student Web Team
 
 Seth Melani Web Designer/Project Manager- sjmelani@gmail.com  
 Diane Selvy Web Developer- dlselvy@gmail.com  
