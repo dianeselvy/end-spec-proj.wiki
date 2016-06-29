@@ -1,5 +1,5 @@
 # Endangered Species Project
-## Client Staging Area | Web210 Summer '16
+## Client Staging Area | WEB210 Summer '16
 
 #### Client
 
