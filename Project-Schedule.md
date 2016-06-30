@@ -1,4 +1,4 @@
-## Endangered Species Theater Project  
+# Endangered Species Theater Project  
 
 
 ### Project Schedule:  
