@@ -1,4 +1,4 @@
-# Endangered Species Project
+# Endangered Theater Species Project
 ## Client Staging Area | WEB210 Summer '16
 
 #### Client
