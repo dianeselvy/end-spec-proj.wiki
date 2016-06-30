@@ -19,7 +19,7 @@ Arel Watson Web Designer- arelwatson@gmail.com
 * [Client Interview](#)
 * [Project Proposal](#)
 * [Project Schedule](#)
-* [Development Staging Server](#)
+* [Development Staging Server](estp.dianeselvy.com)
 * [Information Architecture](#)
 * [Wireframes](#)
 * [Visual Design](#)
