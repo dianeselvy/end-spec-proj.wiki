@@ -1,11 +1,11 @@
-# Endangered Theater Species Project
+# Endangered Theatre Species Project
 ## Client Staging Area | WEB210 Summer '16
 
 #### Client
 
 **Name:** Marilyn Raichle  
 **Email:** raichlm@gmail.com  
-**Organization:** Endangered Species Project  
+**Organization:** Endangered Species Theatre Project  
 **Website:** www.espseattle.org
 
 #### Student Web Team
