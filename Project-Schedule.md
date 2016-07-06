@@ -3,12 +3,21 @@
 
 ### Project Schedule:  
   
+To be completed by 7/15:
 [Information Architecture](#)  
+
+To be completed by 7/22:
 [Wireframes](#)  
+[WordPress Content & Menu System](#)  
+
+To be completed by 7/29:
 [Visual Design](#)  
 [Templates](#)  
-[WordPress Content & Menu System](#)  
-[Visual Design](#)  
 [Design Specifications/Style Guides](#)  
 [Templates/Prototype Theme Creation](#)  
-[Design Implementation](#)
+
+To be completed by 8/5:
+[Design Implementation](#)  
+
+To be completed by 8/19:
+[Final Website Deliverable](#)  
