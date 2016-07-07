@@ -5,7 +5,7 @@
   
 To be completed by 7/15:  
 [Information Architecture](#)  
-[Wordpress](#) and [Github](#)  
+[Wordpress](#) and [Github](https://github.com/dianeselvy/end-spec-proj)  
 
 To be completed by 7/22:  
 [Wireframes](#)  
