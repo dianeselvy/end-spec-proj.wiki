@@ -5,6 +5,7 @@
   
 To be completed by 7/15:  
 [Information Architecture](#)  
+[Wordpress](#) and [Github](#)  
 
 To be completed by 7/22:  
 [Wireframes](#)  
