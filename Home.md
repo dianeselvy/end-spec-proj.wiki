@@ -17,7 +17,7 @@ Arel Watson Web Designer- arelwatson@gmail.com
 ***
 
 * [Client Interview](https://docs.google.com/document/d/1ihMw5cHB2rLd37Qo9YJCYr0E3nu7xJb_cgjrHsJ_0W4/edit)
-* [Project Proposal](https://docs.google.com/document/d/1qx0ZwmKHEO5WD8-ky_k9EFxzoYPQMVfu-x2yaO6V86w/edit)
+* [Project Proposal](https://github.com/dianeselvy/end-spec-proj/wiki/Project-Proposal)
 * [Project Schedule](https://github.com/dianeselvy/end-spec-proj/wiki/Project-Schedule)
 * [Development Staging Server](http://estp.dianeselvy.com)
 * [Information Architecture](#)
