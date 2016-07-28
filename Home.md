@@ -22,7 +22,7 @@ Arel Watson Web Designer- arelwatson@gmail.com
 * [Development Staging Server](http://estp.dianeselvy.com)
 * [Information Architecture](https://docs.google.com/document/d/1J2F6nNQMzBMjkCaL820YmfBFY2FfOkmEBEfDo0glJ6c/edit)
 * [Wireframes](https://drive.google.com/file/d/0B6k7_P_K6GG6VFhUMFl1Z05qZEFOWXJ2elhUUUpYNVhUZ0d3/view?usp=sharing)
-* [Visual Design](#)
+* [Visual Design](https://drive.google.com/file/d/0B6k7_P_K6GG6WXl5dDRvVml1UzQ/view?usp=sharing)
 * [Design Specifications](#)
 * [Final Website and Hand-Off](#)
 
