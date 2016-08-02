@@ -23,7 +23,7 @@ Arel Watson Web Designer- arelwatson@gmail.com
 * [Information Architecture](https://docs.google.com/document/d/1J2F6nNQMzBMjkCaL820YmfBFY2FfOkmEBEfDo0glJ6c/edit)
 * [Wireframes](https://drive.google.com/file/d/0B6k7_P_K6GG6VFhUMFl1Z05qZEFOWXJ2elhUUUpYNVhUZ0d3/view?usp=sharing)
 * [Visual Design](https://drive.google.com/file/d/0B6k7_P_K6GG6WXl5dDRvVml1UzQ/view?usp=sharing)
-* [Design Specifications](#)
+* [Design Specifications](https://drive.google.com/file/d/0B6k7_P_K6GG6a0x6X2pPdk8ydDA/view?usp=sharing)
 * [Final Website and Hand-Off](#)
 
 
